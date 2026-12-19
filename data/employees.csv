@@ -1,0 +1,51 @@
+employee_id,employee_name,department_id,gender,joining_date,experience
+E101,Rahul Sharma,D01,Male,2022-01-15,4
+E102,PRIYA SINGH,D02,female,15/03/2023,3
+E103,amit kumar,D01,M,2021-06-10,5
+E104,Sneha Gupta,D03,F,2024-02-12,2
+E105,,D02,Female,2023-08-20,3
+E106,Rohan Verma,D04,male,Invalid,-2
+E107,Neha Jain,D99,Female,2022-05-10,4
+E101,Rahul Sharma,D01,Male,2022-01-15,4
+E108,Karan Mehta,D03,M,2023-04-12,
+E109,POOJA GUPTA,D02,F,2021-11-15,Five
+E110, Isha Singh ,D03,female,2022-05-15,3
+E111, Ananya Sharma ,D01,female,2022-05-15,3
+E112, Isha Sharma ,D04,female,15/06/2021,-3
+E113, Dev Sharma ,D09,male,2024-03-20,2
+E114, Ravi Sharma ,D03,male,15/06/2021,3
+E115, Ananya Gupta ,D08,female,2022-05-15,9
+E116, Ravi Verma ,D08,Unknown,2022-05-15,3
+E117, Vikram Verma ,D08,male,2022-05-15,6
+E118, Ananya Sharma ,D03,female,15/06/2021,4
+E119, Vikram Verma ,D01,M,2022-05-15,8
+EMP20, Dev Jain ,D02,M,2024-03-20,8
+E121, Kavya Verma ,D08,F,15/06/2021,4
+E122, Kavya Singh ,D09,F,2024-03-20,6
+E123, Isha Singh ,D01,female,2022-05-15,4
+E124, Ravi Sharma ,D08,M,2024-03-20,4
+E125, Ananya Sharma ,D09,F,31/02/2024,1
+E126, Ananya Sharma ,D03,F,2022-05-15,9
+E127, Kavya Singh ,D02,F,2024-03-20,3
+E128, Riya Singh ,D04,female,2022-05-15,2
+E129, Ankit Gupta ,D04,M,15/06/2021,8
+E130, Arjun Sharma ,D99,M,2024-03-20,6
+E131, Vikram Jain ,D02,M,2024-03-20,8
+E132, Meera Jain ,D03,F,15/06/2021,4
+E133, Ankit Verma ,D01,M,2022-05-15,9
+E134, Arjun Jain ,D02,M,15/06/2021,8
+E135,,D01,female,2022-05-15,7
+E136, Ankit Gupta ,D04,M,15/06/2021,7
+E137, Riya Jain ,D03,female,2022-05-15,1
+E138, Ravi Sharma ,D01,M,2024-03-20,8
+E139, Ananya Verma ,D01,F,2022-05-15,2
+E140, Vikram Singh ,D01,M,2024-03-20,ABC
+E141, Dev Sharma ,D04,M,2024-03-20,9
+E142, Ravi Jain ,D09,male,2024-03-20,6
+E143, Kavya Singh ,D02,F,2024-03-20,5
+E144, Kavya Sharma ,D01,female,15/06/2021,2
+E145, Dev Jain ,D06,M,15/06/2021,3
+E146, Arjun Jain ,D03,male,15/06/2021,3
+E147, Isha Gupta ,D08,female,2024-03-20,9
+E148, Dev Gupta ,D09,M,2022-05-15,3
+E148, Dev Gupta ,D09,M,2022-05-15,3

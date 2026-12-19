@@ -1,0 +1,51 @@
+department_id,department_name,location,department_budget
+D01,Data Engineering,Noida,5000000
+D02,ARTIFICIAL INTELLIGENCE,pune,6000000
+D03,software development,Bengaluru,4500000
+D04,Testing,NOIDA,3000000
+D05,Human Resources,,2000000
+D06,Cloud Engineering,Pune,-500000
+D02,ARTIFICIAL INTELLIGENCE,pune,6000000
+D07,,Hyderabad,3500000
+D08,Operations 8,Noida,2100000
+D09,Operations 9,BENGALURU,3500000
+D10,Platform 10, pune ,6700000
+D11,Cloud 11,Noida,5700000
+D12,Finance 12,Noida,ABC
+D13,Cloud 13, pune ,3400000
+D14,Analytics 14,Noida,5500000
+BAD,Platform 15,Hyderabad,3400000
+D16,Finance 16,BENGALURU,7100000
+D17,Support 17,Noida,6800000
+D18,Support 18, pune ,6400000
+D19,Finance 19,,3700000
+D20,Platform 20, pune ,6800000
+D21,Security 21,Noida,2500000
+D22,Finance 22,Noida,4200000
+D23,Support 23,BENGALURU,5800000
+D24,Security 24,Noida,6600000
+D25,Finance 25,Noida,
+D26,Finance 26,Noida,5500000
+D27,Security 27,BENGALURU,5600000
+D28,Platform 28,Noida,2200000
+D29,Operations 29, pune ,6900000
+D30,Security 30,Noida,7400000
+D31,Platform 31,Noida,4400000
+D32,,Hyderabad,6000000
+D33,Support 33,BENGALURU,3000000
+D34,Security 34,BENGALURU,3300000
+D35,Operations 35,BENGALURU,6400000
+D36,Operations 36,Noida,5800000
+D37,Operations 37, pune ,5400000
+D38,Operations 38, pune ,3000000
+D39,Finance 39,Hyderabad,3700000
+D40,Operations 40, pune ,0
+D41,Security 41,Noida,3400000
+D42,Support 42,Noida,7100000
+D43,Security 43,Hyderabad,3700000
+D44,Cloud 44, pune ,7800000
+D45,Analytics 45,BENGALURU,3300000
+D46,Operations 46,Hyderabad,4500000
+D47,Operations 47,Hyderabad,2900000
+D48,Security 48, pune ,3500000
+D48,Security 48, pune ,3500000
